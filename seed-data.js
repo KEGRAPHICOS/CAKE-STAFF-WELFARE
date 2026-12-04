@@ -115,7 +115,7 @@ window.CAKE_SEED_DATA = {
                                            "SEP": 50.0, 
                                            "OCT": 50.0, 
                                            "NOV": 50.0, 
-                                           "DEC": 0 } },
+                                           "DEC": 50.0 } },
         
         { "name": "JOHN NKETIA", "c": { "JAN": 50.0, 
                                            "FEB": 50.0, 
@@ -206,7 +206,7 @@ window.CAKE_SEED_DATA = {
                                            "SEP": 50.0,  
                                            "OCT": 50.0, 
                                            "NOV": 50.0, 
-                                           "DEC": 0 } },
+                                           "DEC": 50.0 } },
         
         { "name": "OBED ASSAN", "c": { "JAN": 50.0, 
                                            "FEB": 50.0, 
@@ -284,7 +284,7 @@ window.CAKE_SEED_DATA = {
                                            "SEP": 50.0,
                                            "OCT": 50.0, 
                                            "NOV": 50.0, 
-                                           "DEC": 0 } },
+                                           "DEC": 50.0 } },
         
         { "name": "SAMUEL ADADE", "c": { "JAN": 50.0, 
                                            "FEB": 50.0, 
