@@ -323,8 +323,8 @@ window.CAKE_SEED_DATA = {
                                            "AUG": 50.0, 
                                            "SEP": 50.0,
                                            "OCT": 50.0, 
-                                           "NOV": 0, 
-                                           "DEC": 0 } },
+                                           "NOV": 50.0, 
+                                           "DEC": 50.0 } },
         
         { "name": "SOLOMON ADDO", "c": { "JAN": 50.0, 
                                            "FEB": 50.0, 
