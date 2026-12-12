@@ -8,7 +8,6 @@
         "PRODUCTION DEPARTMENT": [
             "AMUZU PETER",
             "BONNAH KENNETH",
-            "DANIEL DZIWORNU",
             "DANIEL DARKO",
             "ELLIOT KLUTSE",
             "EMMANUEL NSOR",
@@ -22,7 +21,6 @@
             "PETER BOAKYE",
             "RICHARD ADOMEY",
             "SAMUEL ADADE",
-            "SAMUEL AMPOFO",
             "SEWU TANKO LOMOTEY",
             "VIEKU PATRICK"
         ],
