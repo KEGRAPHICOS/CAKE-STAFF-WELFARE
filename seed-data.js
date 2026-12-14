@@ -11,7 +11,7 @@ window.CAKE_SEED_DATA = {
                                            "SEP": 50.0, 
                                            "OCT": 50.0, 
                                            "NOV": 50.0, 
-                                           "DEC": 0 } },
+                                           "DEC": 50.0 } },
         
         { "name": "AKLI GERSHON", "c": { "JAN": 50.0, 
                                            "FEB": 50.0, 
